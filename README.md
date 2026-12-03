@@ -34,11 +34,20 @@ Datos de salida
 
 Capturas del programa
 
-1. Formulario en estado inicial
+### 1. Formulario en estado inicial
 
-2. Cálculo realizado
+![Formulario inicial](Screenshot%202026-12-03%20180909.png)
 
-3. Mensaje de validación
+
+### 2. Cálculo realizado
+
+![Cálculo realizado](Screenshot%202026-12-03%20181141.png)
+
+
+### 3. Mensaje de validación
+
+![Mensaje de validación](Screenshot%202026-12-03%20181241.png)
+
 
 Tecnologías utilizadas
 
